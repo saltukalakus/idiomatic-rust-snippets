@@ -1,17 +1,17 @@
 
 
-# Two-Pointer Technique
+### Two-Pointer Technique
 
 The **Two-Pointer** technique is an algorithmic pattern that uses two indices (or pointers) to traverse a data structure—typically an array, string, or linked list. By moving these pointers based on specific conditions, you can avoid nested loops, often reducing O(N²) time complexity to O(N).
 
 While Rust highly encourages the use of Iterators for traversal, the two-pointer approach generally requires direct index manipulation (`usize`) when dealing with slices or arrays.
 
-## Common Patterns
+#### Common Patterns
 
-### 1. Opposite Ends (Inward Traversal)
+##### 1. Opposite Ends (Inward Traversal)
 One pointer starts at the beginning (`left = 0`) and the other at the end (`right = len - 1`). They move towards each other until they meet or cross. This is extremely common for searching in sorted arrays or reversing structures.
 
-#### Example: Two Sum in a Sorted Array
+###### Example: Two Sum in a Sorted Array
 **Problem:** Given a *sorted* array of integers, find two numbers that add up to a specific `target`.
 
 ```rust, editable
@@ -47,11 +47,11 @@ fn main() {
 }
 ```
 
-### 2. Same Direction (Iterate and Replace/Read)
+##### 2. Same Direction (Iterate and Replace/Read)
 
 Both pointers start at the beginning. One pointer iterates quickly through the entire collection (the "reader"), while the other pointer moves slowly, keeping track of where to write the next valid element (the "writer").
 
-#### Example: Remove Duplicates from Sorted Array
+###### Example: Remove Duplicates from Sorted Array
 
 **Problem:** Remove duplicates from a sorted array in-place such that each element appears only once, returning the new length.
 
@@ -82,7 +82,7 @@ fn main() {
 }
 ```
 
-### 3. Fast and Slow Pointers (Cycle Detection)
+##### 3. Fast and Slow Pointers (Cycle Detection)
 
 Also known as the "hare and tortoise" algorithm. Two pointers move in the same direction but at different speeds (e.g., one moves 1 step, the other moves 2 steps). This is heavily used in linked lists to detect cycles or find the midpoint.
 
@@ -90,7 +90,7 @@ Also known as the "hare and tortoise" algorithm. Two pointers move in the same d
 
 ---
 
-## Idiomatic Rust Tips for Two-Pointers
+#### Idiomatic Rust Tips for Two-Pointers
 
 * **Prefer `slice::swap`:** If you are using two pointers to swap elements (like reversing an array or partitioning), always use Rust's built-in `slice::swap(i, j)`. It correctly handles the underlying memory and avoids borrowing conflicts.
 ```rust, editable

@@ -1,8 +1,8 @@
-# Bit Manipulation
+### Bit Manipulation
 
 Bit manipulation involves operating directly on the binary representations of numbers. It is incredibly fast, memory-efficient, and often essential for systems programming, cryptography, and optimizing specific algorithmic bottlenecks.
 
-## Core Bitwise Operators in Rust
+#### Core Bitwise Operators in Rust
 
 * `&` (AND): `1` if both bits are `1`, otherwise `0`.
 * `|` (OR): `1` if at least one bit is `1`, otherwise `0`.
@@ -13,7 +13,7 @@ Bit manipulation involves operating directly on the binary representations of nu
 
 ---
 
-## 1. Idiomatic Rust: The Standard Library is Your Friend
+#### 1. Idiomatic Rust: The Standard Library is Your Friend
 
 Before writing clever bit-twiddling hacks, always check if Rust's standard library integer types (`u32`, `i32`, `u8`, etc.) already have a built-in method. These methods are highly optimized and often compile down to single hardware instructions.
 
@@ -42,7 +42,7 @@ fn main() {
 
 ---
 
-## 2. Common Bitmasking Patterns
+#### 2. Common Bitmasking Patterns
 
 When you do need to manipulate specific bits manually, you typically use a "mask" (a specific binary number) combined with a bitwise operator.
 
@@ -80,9 +80,9 @@ fn main() {
 
 ---
 
-## 3. Classic Algorithmic Tricks
+#### 3. Classic Algorithmic Tricks
 
-### Example: Find the Single Number (XOR Trick)
+##### Example: Find the Single Number (XOR Trick)
 
 **Problem:** Given an array where every element appears exactly twice except for one, find that single element.
 **Concept:** `A ^ A = 0` and `A ^ 0 = A`. If you XOR all numbers together, the pairs cancel each other out, leaving only the single number.
@@ -100,7 +100,7 @@ fn main() {
 }
 ```
 
-### Example: Brian Kernighan's Algorithm
+##### Example: Brian Kernighan's Algorithm
 
 **Problem:** Count the number of set bits (`1`s) in an integer (if you couldn't use `.count_ones()`).
 **Concept:** The operation `n & (n - 1)` always drops the lowest set bit of `n`.
@@ -125,7 +125,7 @@ fn main() {
 }
 ```
 
-## When to Use Bit Manipulation
+#### When to Use Bit Manipulation
 
 Consider using this pattern if the problem involves:
 

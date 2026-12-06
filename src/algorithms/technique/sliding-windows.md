@@ -1,17 +1,17 @@
 
-# Sliding Window Technique
+### Sliding Window Technique
 
 The **Sliding Window** algorithm is a subset of the two-pointer technique. It is primarily used to solve problems involving arrays or strings where you need to find a contiguous subarray or substring that satisfies a specific condition (e.g., longest, shortest, or specific sum).
 
 It works by maintaining a "window" of elements—which can be of fixed or variable size—and sliding it across the data structure to avoid redundant calculations.
 
-## 1. Fixed-Size Sliding Window
+#### 1. Fixed-Size Sliding Window
 
 In a fixed-size sliding window, the size of the window (`k`) remains constant throughout the traversal.
 
 **Idiomatic Rust Note:** Rust makes fixed-size windows incredibly ergonomic through the standard library's `slice::windows()` method, which returns an iterator over all contiguous windows of length `size`.
 
-### Example: Maximum Sum Subarray of Size K
+##### Example: Maximum Sum Subarray of Size K
 
 **Problem:** Given an array of integers and a number `k`, find the maximum sum of a contiguous subarray of size `k`.
 
@@ -37,7 +37,7 @@ fn main() {
 
 *Note: While `windows()` recalculates the sum from scratch for each window, it is often fast enough for small `k` and highly readable. For very large `k` where performance is critical, a manual sliding sum (subtracting the outgoing element and adding the incoming element) is preferred.*
 
-### Example: Manual Fixed Window (O(N) Optimization)
+##### Example: Manual Fixed Window (O(N) Optimization)
 
 ```rust, editable
 pub fn max_sum_fixed_manual(arr: &[i32], k: usize) -> Option<i32> {
@@ -67,7 +67,7 @@ fn main() {
 
 ---
 
-## 2. Variable-Size Sliding Window
+#### 2. Variable-Size Sliding Window
 
 In a variable-size window, the window expands and contracts dynamically based on a specific condition. You typically use two pointers (`left` and `right`) to represent the bounds of the window.
 
@@ -77,7 +77,7 @@ In a variable-size window, the window expands and contracts dynamically based on
 2. If the window condition is violated, contract the window by moving the `left` pointer until the condition is satisfied again.
 3. Update your target metric (e.g., max length, min length) at the appropriate time.
 
-### Example: Minimum Size Subarray Sum
+##### Example: Minimum Size Subarray Sum
 
 **Problem:** Find the minimal length of a contiguous subarray of which the sum is greater than or equal to `target`. This approach assumes `nums` contains only positive integers, otherwise the window cannot be shrunk unambiguously.
 
@@ -116,7 +116,7 @@ fn main() {
 }
 ```
 
-### Example: Longest Substring Without Repeating Characters
+##### Example: Longest Substring Without Repeating Characters
 
 **Problem:** Find the length of the longest substring without repeating characters.
 
@@ -153,7 +153,7 @@ fn main() {
 }
 ```
 
-## When to use Sliding Window
+#### When to use Sliding Window
 
 Consider using this pattern if the problem asks for:
 
