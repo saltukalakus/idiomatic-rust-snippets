@@ -12,3 +12,5 @@ Algorithms are step-by-step procedures for solving problems or performing comput
 down into overlapping subproblems.
 
 5- [Cryptographic Algorithms](./cryptographic): Secure data and communications.
+
+6- [Array & String Techniques](./technique/intro.md): General-purpose traversal strategies—sliding window, two-pointer, and bit manipulation—that recur across many problems.
