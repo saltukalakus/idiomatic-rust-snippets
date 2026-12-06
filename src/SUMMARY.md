@@ -134,3 +134,7 @@
     - [SHA-256](./algorithms/cryptographic/sha-256.md)
     - [Diffie-Hellman](./algorithms/cryptographic/diffie-hellman.md)
     - [Bcrypt](./algorithms/cryptographic/bcrypt.md)
+  - [Array & String Techniques](./algorithms/technique/intro.md)
+    - [Sliding Window](./algorithms/technique/sliding-windows.md)
+    - [Two-Pointer](./algorithms/technique/two-pointer.md)
+    - [Bit Manipulation](./algorithms/technique/bit-manipulation.md)
