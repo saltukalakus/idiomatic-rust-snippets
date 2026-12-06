@@ -1,6 +1,6 @@
 ### Array & String Techniques
 
-These are general-purpose traversal strategies for arrays and strings that recur across many problems, independent of any single algorithm family. Recognizing them lets you reach for a proven $O(N)$ approach instead of reinventing a solution from scratch.
+These are general-purpose traversal strategies for arrays and strings that recur across many problems, independent of any single algorithm family. Recognizing them lets you reach for a proven O(N) approach instead of reinventing a solution from scratch.
 
 1- [Sliding Window](./sliding-windows.md): Maintains a contiguous window of fixed or variable size over an array or string, expanding and contracting it to avoid redundant recomputation.
 
